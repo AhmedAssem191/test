@@ -12,7 +12,7 @@ const bootstrap = async (app, express) => {
   app.use("/users", userRouter);
   app.use("/blogs", blogRouter);
 
-  app.all("*dummy", (req, res, next) => {
+  app.all("/*dummy", (req, res, next) => {
     res.status(404).json({ message: "Not Found Handler!!" });
   });
 };

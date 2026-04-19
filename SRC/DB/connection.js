@@ -15,6 +15,8 @@ export const connectDB = async () => {
       console.error("❌ Unable to connect to the database:", error);
     }
   }
+ await testConnection();
+
 };
 
 export const syncTables = async () => {

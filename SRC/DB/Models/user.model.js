@@ -53,7 +53,7 @@ export const UserModel = sequelize.define(
     },
   },
   {
-    timestamps: false, // this option make createdat and updated at
+    timestamps: true, // this option make createdat and updated at
     freezeTableName: true,
     paranoid:true
   },
